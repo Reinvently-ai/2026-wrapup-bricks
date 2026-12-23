@@ -39,7 +39,7 @@ p{margin:0 0 10px;color:var(--soft)}
 .b0{--c:#c9480a;--t:#fff}.b1{--c:#0b7a7c;--t:#fff}.b2{--c:#ffc145;--t:#22304a}.b3{--c:#a9b3c0;--t:#22304a}
 #end,#guest{background:#22304a;color:#fff;border-radius:14px;padding:18px;margin-bottom:12px}
 #end b,#guest b{display:block;font:700 clamp(26px,6vw,40px)/1.05 Georgia,serif;margin-bottom:8px}
-#end p,#guest p{color:#e6e9ef}#end .act{border-color:#fff;color:#fff}#end .act.main{border-color:#c9480a}#panel{margin-top:16px}#pic{display:block;width:min(100%,340px);border-radius:10px}a.act{display:inline-flex;align-items:center;text-decoration:none}
+#end p,#guest p{color:#e6e9ef}#end .act{border-color:#fff;color:#fff}#end .act.main{border-color:#c9480a}#panel{margin-top:16px}#join{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin-top:16px;padding-top:14px;border-top:1px solid #ffffff40;color:#fff}#end #sub{background:#fff;color:#22304a}#pic{display:block;width:min(100%,340px);border-radius:10px}a.act{display:inline-flex;align-items:center;text-decoration:none}
 #copied{width:100%;font-family:inherit;font-size:16px;line-height:1.4;margin-top:10px;padding:10px;border-radius:8px;border:0;background:#fff;color:#22304a}
 header{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:8px}#brand{flex:none;display:grid;justify-items:end;gap:2px;font-weight:600;font-size:13px;line-height:1.5}#brand span{display:flex;align-items:center;gap:5px}#brand span a{display:inline-flex;align-items:center;gap:4px}@media(max-width:560px){header{gap:8px}header h1{font-size:26px}#brand{font-size:11px}#logo{width:20px;height:20px}}
 a{color:inherit}[hidden]{display:none!important}
@@ -49,6 +49,7 @@ a{color:inherit}[hidden]{display:none!important}
 <section id="tray" aria-live="polite"><div class="hold" id="hold"></div>
 <div class="bar"><span id="count"></span><button class="act" id="undo">Undo</button><button class="act main" id="check">Compare</button></div></section>
 <section id="end" hidden><b id="score"></b><p id="say"></p><div class="bar"><button class="act main" id="share">Share my grid</button><button class="act" id="edit">Change my mind</button><button class="act" id="again">Start again</button></div>
+<div id="join"><span>Enjoyed this? I'll send you the next one.</span><a class="act" id="sub" href="https://aisurvivorsclub.substack.com/subscribe?utm_source=bricks-game" target="_blank" rel="noopener">Subscribe free</a></div>
 <div id="panel" hidden><img id="pic" alt="Picture of your finished grid"><div class="bar"><button class="act main" id="send">Send it</button><a class="act" id="savepic" download="my-ai-grid.png">Save picture</a><button class="act" id="copy">Copy text and link</button></div><p>If saving doesn't work, press and hold the picture, or right-click it.</p><textarea id="copied" rows="5" readonly aria-label="Your result and link, ready to copy"></textarea></div></section>
 <section id="guest" hidden><b>Someone shared their grid with you</b><p>This is how they sorted 21 things AI changed in 2026. Would you put them in the same boxes?</p><div class="bar"><button class="act main" id="mine">Sort them yourself</button></div></section>
 <div id="board"></div>
